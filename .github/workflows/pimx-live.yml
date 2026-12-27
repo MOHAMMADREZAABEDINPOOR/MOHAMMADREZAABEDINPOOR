@@ -1,0 +1,36 @@
+name: PIMX live panels
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"   # every 6 hours (GitHub may delay scheduled runs)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/pimx_live_stats.py"]
+
+permissions:
+  contents: write
+
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generate live SVG panels
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PIMX_USER: ${{ github.repository_owner }}
+          PIMX_OUT: theme/src
+        run: |
+          python scripts/pimx_live_stats.py
+          python scripts/pimx_theme.py
+      - name: Commit if changed
+        run: |
+          git config user.name "pimx-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add theme/src/live-*.svg assets/pimx
+          git diff --cached --quiet || git commit -m "chore(pimx): refresh live panels"
+          git push

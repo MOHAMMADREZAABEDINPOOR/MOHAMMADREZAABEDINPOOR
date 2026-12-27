@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="330" viewBox="0 0 590 330" role="img" aria-label="Languages across repositories">
+<style>.sans{font-family:'Segoe UI','Inter',Ubuntu,'Helvetica Neue',Arial,sans-serif}.mono{font-family:'JetBrains Mono','Cascadia Code',Consolas,'SFMono-Regular',Menlo,monospace}
+.in{animation:in .9s ease}@keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.bl{animation:bl 1.4s steps(1) infinite}@keyframes bl{50%{opacity:0}}</style>
+<rect x=".5" y=".5" width="589" height="329" rx="14" fill="#0A0A0A" stroke="#262626"/>
+<text x="30" y="38" class="mono" font-size="11" letter-spacing="2" fill="#A3A3A3">LANGUAGES · BY REPOSITORY</text><text x="30" y="75" class="sans" font-size="13" font-weight="600" fill="#E9E9E9">Python</text>
+<rect x="140" y="64" width="300" height="12" rx="6" fill="#202020"/>
+<rect x="140" y="64" width="300" height="12" rx="6" fill="#666666"><animate attributeName="width" values="0;300" dur="1.4s" begin="0.00s" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/></rect>
+<circle cx="140" cy="70" r="3" fill="#FFFFFF"><animate attributeName="cx" values="140;440;140" dur="3.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="3.0s" repeatCount="indefinite"/></circle>
+<text x="455" y="75" class="mono" font-size="12" fill="#B3B3B3">20 repos · 33%</text><text x="30" y="105" class="sans" font-size="13" font-weight="600" fill="#E9E9E9">TypeScript</text>
+<rect x="140" y="94" width="300" height="12" rx="6" fill="#202020"/>
+<rect x="140" y="94" width="255" height="12" rx="6" fill="#717171"><animate attributeName="width" values="0;255" dur="1.4s" begin="0.12s" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/></rect>
+<circle cx="140" cy="100" r="3" fill="#FFFFFF"><animate attributeName="cx" values="140;395;140" dur="3.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="3.4s" repeatCount="indefinite"/></circle>
+<text x="455" y="105" class="mono" font-size="12" fill="#B3B3B3">17 repos · 28%</text><text x="30" y="135" class="sans" font-size="13" font-weight="600" fill="#E9E9E9">JavaScript</text>
+<rect x="140" y="124" width="300" height="12" rx="6" fill="#202020"/>
+<rect x="140" y="124" width="165" height="12" rx="6" fill="#F06C6C"><animate attributeName="width" values="0;165" dur="1.4s" begin="0.24s" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/></rect>
+<circle cx="140" cy="130" r="3" fill="#FFFFFF"><animate attributeName="cx" values="140;305;140" dur="3.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="3.8s" repeatCount="indefinite"/></circle>
+<text x="455" y="135" class="mono" font-size="12" fill="#B3B3B3">11 repos · 18%</text><text x="30" y="165" class="sans" font-size="13" font-weight="600" fill="#E9E9E9">HTML</text>
+<rect x="140" y="154" width="300" height="12" rx="6" fill="#202020"/>
+<rect x="140" y="154" width="60" height="12" rx="6" fill="#326DCD"><animate attributeName="width" values="0;60" dur="1.4s" begin="0.36s" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/></rect>
+<circle cx="140" cy="160" r="3" fill="#FFFFFF"><animate attributeName="cx" values="140;200;140" dur="4.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="4.2s" repeatCount="indefinite"/></circle>
+<text x="455" y="165" class="mono" font-size="12" fill="#B3B3B3">4 repos · 7%</text><text x="30" y="195" class="sans" font-size="13" font-weight="600" fill="#E9E9E9">C++</text>
+<rect x="140" y="184" width="300" height="12" rx="6" fill="#202020"/>
+<rect x="140" y="184" width="45" height="12" rx="6" fill="#397CEB"><animate attributeName="width" values="0;45" dur="1.4s" begin="0.48s" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/></rect>
+<circle cx="140" cy="190" r="3" fill="#FFFFFF"><animate attributeName="cx" values="140;185;140" dur="4.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="4.6s" repeatCount="indefinite"/></circle>
+<text x="455" y="195" class="mono" font-size="12" fill="#B3B3B3">3 repos · 5%</text><text x="30" y="225" class="sans" font-size="13" font-weight="600" fill="#E9E9E9">CSS</text>
+<rect x="140" y="214" width="300" height="12" rx="6" fill="#202020"/>
+<rect x="140" y="214" width="30" height="12" rx="6" fill="#176C36"><animate attributeName="width" values="0;30" dur="1.4s" begin="0.60s" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/></rect>
+<circle cx="140" cy="220" r="3" fill="#FFFFFF"><animate attributeName="cx" values="140;170;140" dur="5.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="5.0s" repeatCount="indefinite"/></circle>
+<text x="455" y="225" class="mono" font-size="12" fill="#B3B3B3">2 repos · 3%</text><text x="30" y="255" class="sans" font-size="13" font-weight="600" fill="#E9E9E9">Rust</text>
+<rect x="140" y="244" width="300" height="12" rx="6" fill="#202020"/>
+<rect x="140" y="244" width="15" height="12" rx="6" fill="#8AB3F6"><animate attributeName="width" values="0;15" dur="1.4s" begin="0.72s" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/></rect>
+<circle cx="140" cy="250" r="3" fill="#FFFFFF"><animate attributeName="cx" values="140;155;140" dur="5.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="5.4s" repeatCount="indefinite"/></circle>
+<text x="455" y="255" class="mono" font-size="12" fill="#B3B3B3">1 repos · 2%</text><text x="30" y="285" class="sans" font-size="13" font-weight="600" fill="#E9E9E9">Blade</text>
+<rect x="140" y="274" width="300" height="12" rx="6" fill="#202020"/>
+<rect x="140" y="274" width="15" height="12" rx="6" fill="#3779E4"><animate attributeName="width" values="0;15" dur="1.4s" begin="0.84s" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/></rect>
+<circle cx="140" cy="280" r="3" fill="#FFFFFF"><animate attributeName="cx" values="140;155;140" dur="5.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="5.8s" repeatCount="indefinite"/></circle>
+<text x="455" y="285" class="mono" font-size="12" fill="#B3B3B3">1 repos · 2%</text></svg>

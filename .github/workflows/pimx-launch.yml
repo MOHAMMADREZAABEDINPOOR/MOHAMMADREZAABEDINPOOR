@@ -1,0 +1,51 @@
+name: PIMX launch pad
+
+on:
+  issues:
+    types: [opened]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: pimx-launch
+  cancel-in-progress: false
+
+jobs:
+  launch:
+    if: github.event_name == 'workflow_dispatch' || startsWith(github.event.issue.title, 'launch') || startsWith(github.event.issue.title, '🛰️ launch')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Put the satellite in orbit
+        id: go
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            python scripts/pimx_launch.py --render
+          else
+            python scripts/pimx_launch.py
+          fi
+      - name: Commit
+        run: |
+          git config user.name "pimx-mission-control"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/orbit.json theme/src/orbit.svg assets/pimx README.md
+          git diff --cached --quiet || git commit -m "🛰️ launch: @${{ github.event.issue.user.login || 'render' }}"
+          git pull --rebase origin ${{ github.ref_name }} || true
+          git push
+      - name: Reply and close
+        if: github.event_name == 'issues'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const login = context.payload.issue.user.login;
+            await github.rest.issues.createComment({
+              ...context.repo, issue_number: context.issue.number,
+              body: `🛰️ **Liftoff, @${login}!** Your satellite is now orbiting PIMX.\n\nGo back to the [profile](https://github.com/${context.repo.owner}) in a minute and look for yourself in the launch pad. Thanks for dropping by 💚`
+            });
+            await github.rest.issues.update({ ...context.repo, issue_number: context.issue.number, state: 'closed', state_reason: 'completed' });

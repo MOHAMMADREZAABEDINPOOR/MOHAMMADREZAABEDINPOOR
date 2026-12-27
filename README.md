@@ -1,198 +1,250 @@
-<div align="center">
+<a href="https://pimx.pages.dev"><img src="assets/pimx/hero.svg" width="100%" alt="Mohammadreza Abedinpoor, builder of the PIMX ecosystem"/></a>
 
-<img src="assets/readme/profile-hero.gif" width="1200" height="540" alt="Mohammadreza Abedinpoor — three-dimensional PIMX lettering, an orbiting globe, AI assistant and keyboard" />
+<p align="center">
+<a href="https://pimx.pages.dev"><img src="assets/pimx/btn-portfolio.svg" height="36" alt="portfolio"/></a>&nbsp;
+<a href="#fleet"><img src="assets/pimx/btn-projects.svg" height="36" alt="see the projects"/></a>&nbsp;
+<a href="https://github.com/MOHAMMADREZAABEDINPOOR/MOHAMMADREZAABEDINPOOR/issues/new?title=launch%20%7C%20hello%20from%20&body=Just%20press%20%2A%2ASubmit%20new%20issue%2A%2A.%20You%20can%20change%20the%20message%20after%20%60launch%20%7C%60%20%2860%20characters%20max%29.%0A%0AA%20GitHub%20Action%20will%20put%20your%20avatar%20into%20orbit%20on%20the%20profile%20within%20a%20couple%20of%20minutes%2C%20reply%20here%20and%20close%20this%20issue."><img src="assets/pimx/btn-launch.svg" height="36" alt="launch your satellite"/></a>
+</p>
 
-**[🌐 English](README.md) · [🇮🇷 فارسی](README.fa.md)**
+<p align="center"><a href="README.fa.md"><img src="assets/pimx/btn-persian.svg" height="36" alt="Persian version"/></a>&nbsp;<img src="https://komarev.com/ghpvc/?username=MOHAMMADREZAABEDINPOOR&label=VISITORS&color=EF4444&style=for-the-badge&labelColor=111111" height="36" alt="visitors"/></p>
 
-[✨ Featured work](#featured) · [🚀 Current projects](#current) · [🧰 Toolkit](#toolkit) · [🤝 Connect](#connect)
+<a id="hello"></a>
+<img src="assets/pimx/tab-hello.svg" width="100%" alt="01 hello, world"/>
+<img src="assets/pimx/about.svg" width="100%" alt="About: student developer from Rasht, Iran, building PIMX since 2021"/>
 
+<a id="now"></a>
+<img src="assets/pimx/tab-now.svg" width="100%" alt="02 ~/now"/>
+<img src="assets/pimx/terminal.svg" width="100%" alt="whoami: Mohammadreza Abedinpoor; principles; what I am building now; what is next"/>
 
-[![Live GitHub statistics](assets/readme/live-profile.svg)](https://github.com/MOHAMMADREZAABEDINPOOR)
-
-</div>
-
-# 👋 Hey, I'm Mohammadreza Abedinpoor.
-
-I create **PIMX**: independent tools for **AI, the web, Windows and Telegram**. A mistyped sentence, a file that needs converting, a research workflow or a satellite orbit can all become the starting point for a project. I care about useful software with a visual identity of its own.
-
-![PIMX project collection: 33 current projects, 63 public repositories and English/Persian documentation](assets/readme/profile-status.svg)
-
-## 🌌 Three directions. One ecosystem.
-
-| <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_AGENT"><img src="assets/readme/lab-ai.gif" width="260" height="182" alt="Intelligence" /></a><br>**🧠 Intelligence**<br><sub>AI workspaces, conversations, research and useful artifacts.</sub> | <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_SWAP"><img src="assets/readme/lab-build.gif" width="260" height="182" alt="Engineering" /></a><br>**⌨️ Engineering**<br><sub>Browser tools, Windows utilities and applications for real workflows.</sub> | <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMXSATS"><img src="assets/readme/lab-explore.gif" width="260" height="182" alt="Exploration" /></a><br>**🛰️ Exploration**<br><sub>Orbital data, weather, visual experiments and worlds in three dimensions.</sub> |
-|:---:|:---:|:---:|
-
-<a id="new-projects"></a>
-
-## 🆕 Fresh from my workspace
-
-Three projects, three identities. Complete English and Persian guides, with a dedicated 3D scene for each.
-
-| <a href="https://github.com/MOHAMMADREZAABEDINPOOR/pimxportfolio"><img src="assets/readme/v5-pimxportfolio-tile.gif" width="260" height="182" alt="pimxportfolio — original animated 3D scene" /></a><br>**🌌 PIMX PORTFOLIO**<br><sub>My multilingual project exhibition: real previews, interactive 3D, CV and certificates.</sub><br>[📖 Explore project](https://github.com/MOHAMMADREZAABEDINPOOR/pimxportfolio) · [🌐 Open website](https://pimx.pages.dev/) | <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_AGENT_BOT"><img src="assets/readme/v5-PIMX_AGENT_BOT-tile.gif" width="260" height="182" alt="PIMX_AGENT_BOT — original animated 3D scene" /></a><br>**🤖 PIMX AGENT BOT**<br><sub>An AI workspace inside Telegram: providers, streamed chats, memory and portable archives.</sub><br>[📖 Explore project](https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_AGENT_BOT) | <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_SUPPORT"><img src="assets/readme/v5-PIMX_SUPPORT-tile.gif" width="260" height="182" alt="PIMX_SUPPORT — original animated 3D scene" /></a><br>**💛 PIMX SUPPORT**<br><sub>A personal support page with an interactive heart, wallet search, copy and QR.</sub><br>[📖 Explore project](https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_SUPPORT) |
-|:---:|:---:|:---:|
-
-<a id="featured"></a>
-
-## ✨ Featured projects
-
-**16 projects from my portfolio: 15 websites and one browser extension.** Each card has its own animated 3D or custom illustration and opens the project. Source links are included where public.
-
-| <a href="https://pimxagent.pages.dev"><img src="assets/readme/site-PIMX_AGENT.gif" width="400" height="280" alt="PIMX AGENT — animated 3D scene" /></a><br>**PIMX AGENT**<br><sub>Explore PIMX Agent, its capabilities and the workspace.</sub><br><a href="https://pimxagent.pages.dev">🌐 Open website</a> · <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_AGENT">💻 Source</a> | <a href="https://pimxmorph.pages.dev"><img src="assets/readme/art-20261017-PIMX_MORPH.gif" width="400" height="280" alt="PIMX MORPH: original animated 3D illustration" /></a><br>**PIMX MORPH**<br><sub>Convert files locally, keep finished outputs in your library and save tools for offline use.</sub><br><a href="https://pimxmorph.pages.dev">🌐 Open website</a> · <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_MORPH">💻 Source</a> |
-|:---:|:---:|
-| <a href="https://pimxveil.pages.dev"><img src="assets/readme/site-PIMX_VEIL.gif" width="400" height="280" alt="PIMX VEIL — animated 3D scene" /></a><br>**PIMX VEIL**<br><sub>Encrypt a payload and place it inside a carrier file.</sub><br><a href="https://pimxveil.pages.dev">🌐 Open website</a> · <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_VEIL">💻 Source</a> | <a href="https://pimxnode.pages.dev"><img src="assets/readme/art-20261017-PIMX_NODE.gif" width="400" height="280" alt="PIMX NODE: original animated 3D illustration" /></a><br>**PIMX NODE**<br><sub>Invite devices by QR and exchange encrypted files, folders and text through WebRTC.</sub><br><a href="https://pimxnode.pages.dev">🌐 Open website</a> · <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_NODE">💻 Source</a> |
-| <a href="https://pimxmoji.pages.dev"><img src="assets/readme/art-20261017-PIMX_MOJI.gif" width="400" height="280" alt="PIMX MOJI: original animated 3D illustration" /></a><br>**PIMX MOJI**<br><sub>Make ASCII, word and emoji art with 300 styles, motion and a local project library.</sub><br><a href="https://pimxmoji.pages.dev">🌐 Open website</a> · <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_MOJI">💻 Source</a> | <a href="https://pimxsats.pages.dev"><img src="assets/readme/site-PIMXSATS.gif" width="400" height="280" alt="PIMX SATS — animated 3D scene" /></a><br>**PIMX SATS**<br><sub>Explore satellites, orbital passes and the solar system.</sub><br><a href="https://pimxsats.pages.dev">🌐 Open website</a> · <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMXSATS">💻 Source</a> |
-| <a href="https://pimxwide.pages.dev"><img src="assets/readme/art-20261017-PIMX_WIDE.gif" width="400" height="280" alt="PIMX WIDE: original animated 3D illustration" /></a><br>**PIMX WIDE**<br><sub>Encrypt text, files and folders; keep packages in a local vault and create encrypted backups.</sub><br><a href="https://pimxwide.pages.dev">🌐 Open website</a> · <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_WIDE">💻 Source</a> | <a href="https://pimxeltex.pages.dev"><img src="assets/readme/site-PIMX_ELTEX.gif" width="400" height="280" alt="PIMX ELTEX — animated 3D scene" /></a><br>**PIMX ELTEX**<br><sub>Explore AI videos, prompts and website-building projects.</sub><br><a href="https://pimxeltex.pages.dev">🌐 Open website</a> · <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_ELTEX">💻 Source</a> · <a href="https://pimx-eltex.mohammadrezaabedinpoor6.workers.dev">Workers</a> |
-| <a href="https://pimx-weather.pages.dev"><img src="assets/readme/site-PIMX_WEATHER.gif" width="400" height="280" alt="PIMX WEATHER — animated 3D scene" /></a><br>**PIMX WEATHER**<br><sub>A visual weather dashboard with forecasts and sky views.</sub><br><a href="https://pimx-weather.pages.dev">🌐 Open website</a> · <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_WEATHER">💻 Source</a> | <a href="https://pimxpassdns.pages.dev"><img src="assets/readme/art-20261017-PIMX_PASS_DNS.gif" width="400" height="280" alt="PIMX PASS DNS: original animated 3D illustration" /></a><br>**PIMX PASS / DNS**<br><sub>Compare real DoH responses on your connection; save results and follow device setup guides.</sub><br><a href="https://pimxpassdns.pages.dev">🌐 Open website</a> · <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_PASS_DNS">💻 Source</a> |
-| <a href="https://pimxportal.pages.dev"><img src="assets/readme/site-PIMX_PORTAL.gif" width="400" height="280" alt="PIMX PORTAL — animated 3D scene" /></a><br>**PIMX PORTAL**<br><sub>Discover live PIMX tools from one ecosystem navigator.</sub><br><a href="https://pimxportal.pages.dev">🌐 Open website</a> · <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_PORTAL">💻 Source</a> | <a href="https://pimxfail.pages.dev"><img src="assets/readme/site-PIMX_FAIL.gif" width="400" height="280" alt="PIMX FAIL — animated 3D scene" /></a><br>**PIMX FAIL**<br><sub>Browse startup stories, failure lessons and technical blueprints.</sub><br><a href="https://pimxfail.pages.dev">🌐 Open website</a> · <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_FAIL">💻 Source</a> |
-| <a href="https://soheileghtesadiportal.pages.dev"><img src="assets/readme/site-soheileghtesadiportal.gif" width="400" height="280" alt="SOHEIL / LINKS — animated 3D scene" /></a><br>**SOHEIL / LINKS**<br><sub>A bilingual link hub for Soheil’s social channels.</sub><br><a href="https://soheileghtesadiportal.pages.dev">🌐 Open website</a> |<a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_VOICE"><img src="assets/readme/voice-PIMX_VOICE.gif" width="400" height="280" alt="PIMXVOICE — animated 3D waveform and bilingual subtitle scene" /></a><br>**PIMXVOICE**<br><sub>Live Gemini dubbing and bilingual subtitles, preset voices, custom styling and multi-key failover.</sub><br><a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_VOICE/releases/latest">Download extension</a> · <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_VOICE">GitHub</a> |
-| <a href="https://pimxstudy.pages.dev"><img src="assets/readme/site-PIMX_STUDY.gif" width="400" height="280" alt="PIMX STUDY — animated 3D scene" /></a><br>**PIMX STUDY**<br><sub>Persian AI study workspace for Discrete Math, Physics I and Math 1.</sub><br><a href="https://pimxstudy.pages.dev">🌐 Open website</a> · <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_STUDY">💻 Source</a> | <a href="https://mahyar-english-academy.pages.dev"><img src="assets/readme/site-mahyar-english-academy.svg" width="400" height="280" alt="Mahyar 800-Day English Academy — offline-first PWA and Cloudflare D1 learning platform" /></a><br>**MAHYAR ENGLISH ACADEMY**<br><sub>800-Day Pre-A1 → CEFR C1 English Learning Platform · Offline-first PWA + Cloudflare D1.</sub><br><sub>`Next.js 15` · `React 19` · `TypeScript` · `Tailwind CSS` · `Cloudflare Pages & D1`</sub><br><a href="https://mahyar-english-academy.pages.dev">🌐 Open website</a> · <a href="https://github.com/MOHAMMADREZAABEDINPOOR/mahyar-english-academy">🔒 Private repo</a> |
-
-### ⌨️ PIMX SWAP — install it on Windows
-
-<a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_SWAP/releases/latest"><img src="assets/readme/project-PIMX_SWAP.gif" width="400" height="280" alt="PIMX SWAP — Windows keyboard layout correction" /></a>
-
-`sghl` → `سلام`, locally on Windows. **[Download the installer](https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_SWAP/releases/latest)**, choose your layouts and use the shortcuts. A local idle-tray measurement with the editor closed used about **13 MiB RAM**; the repository documents the measurement conditions.
-
-## 🛠️ From an idea to a tool
-
-<img src="assets/readme/build-process.gif" width="1200" height="340" alt="A three-dimensional workflow: idea, design, code, refine" />
-
-| Step | What I care about |
-|:---|:---|
-| 💡 Idea | Start with a problem or something worth exploring. |
-| 🎨 Design | Make the workflow and visual identity work together. |
-| 🧑‍💻 Build | Choose tools that fit the browser, desktop, bot or backend. |
-| 🔁 Refine | Improve behavior and make the project easier to understand. |
-
-## 📊 A footprint of building
-
-<img src="assets/readme/activity.gif" width="1200" height="340" alt="Three-dimensional rendering of actual GitHub contribution activity" />
-
-Actual GitHub contribution activity from October 8, 2025 to October 7, 2026. Each column represents a day; its height shows relative activity. This is a snapshot captured on **October 7, 2026**.
-
-
-<a id="toolkit"></a>
-
-## 🧰 Tools behind the projects
-
-These technologies appear in the repositories across this collection.
-
-| Area | Technologies | Explore |
-|:---|:---|:---|
-| 🎨 Interfaces | TypeScript · React · Next.js · Vite · Tailwind CSS | [PIMX DASH](https://github.com/MOHAMMADREZAABEDINPOOR/PIMXDASH) |
-| 🖥️ Desktop | Rust · Tauri · Windows APIs | [PIMX SWAP](https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_SWAP) |
-| ⚙️ Services | Node.js · Express · Python · Django · PHP · Laravel | [SHOP 02 / LARAVEL](https://github.com/MOHAMMADREZAABEDINPOOR/shop2) |
-| ☁️ Edge & bots | Cloudflare Workers · Deno · Supabase · Telegram | [PIMX SONIC · V2](https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_SONIC_BOT_V2) |
-| 🗄️ Data | SQLite · PostgreSQL · Cloudflare D1 | [PIMX PLANNER](https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_PLANNER) |
-| 🪐 Browser capabilities | Three.js · Canvas · WebRTC · Web Crypto | [PIMX NODE](https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_NODE) |
-
-<a id="current"></a>
-
-## 🚀 The current project directory
-
-Published projects from my current workspace. Each repository has an English guide and a complete Persian edition.
-
-| Project | What it does |
-|:---|:---|
-| 🎓 [MAHYAR ENGLISH ACADEMY](https://github.com/MOHAMMADREZAABEDINPOOR/mahyar-english-academy) | 800-Day Pre-A1 → CEFR C1 English Learning Platform · Offline-first PWA + Cloudflare D1 (`Next.js 15` · `React 19` · `TypeScript` · `Tailwind CSS` · `Cloudflare Pages & D1`) · [🌐 Open website](https://mahyar-english-academy.pages.dev) |
-| 📚 [PIMX STUDY](https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_STUDY) | Persian AI study workspace for Discrete Mathematics, Physics I and Math 1 with multi-provider routing and local memory. |
-| [PIMXVOICE](https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_VOICE) | Live Gemini dubbing and bilingual subtitles, preset voices, custom styling and multi-key failover. |
-| 🌌 [PIMX PORTFOLIO](https://github.com/MOHAMMADREZAABEDINPOOR/pimxportfolio) | A ten-language personal project exhibition with dedicated 3D artwork, CV and credentials. |
-| 🤖 [PIMX AGENT BOT](https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_AGENT_BOT) | Telegram bot and Mini App with multi-provider AI, memory, streaming and portable archives. |
-| 🧠 [PIMX AGENT](https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_AGENT) | An AI workspace for conversations, research and document workflows. |
-| ⌨️ [PIMX SWAP](https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_SWAP) | Correct mistyped keyboard layouts on Windows, locally. |
-| 🧩 [PIMX DASH](https://github.com/MOHAMMADREZAABEDINPOOR/PIMXDASH) | A new-tab workspace for bookmarks, search and focus. |
-| 🔄 [PIMX MORPH](https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_MORPH) | Convert images, PDFs, documents, audio, video and structured data locally. Upload first to see compatible outputs, save finished conversions in a browser library, and install the app with downloaded tools available offline. |
-| 🎵 [PIMX SONIC · V2](https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_SONIC_BOT_V2) | A Supabase Edge Function for Telegram media-link workflows. |
-| 🛍️ [SHOP 02 / LARAVEL](https://github.com/MOHAMMADREZAABEDINPOOR/shop2) | A Laravel storefront with product variants, carts and role-based administration. |
-| 📉 [PIMX FAIL](https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_FAIL) | Discover failed startups, their stories and lessons. |
-| 🔗 [PIMX NODE](https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_NODE) | Send files, folders and text between browsers through encrypted WebRTC connections. Invite devices by QR, approve recipients, manage transfer queues and verify file integrity; signaling runs on Node.js or Cloudflare Durable Objects. |
-| 🎨 [PIMX MOJI](https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_MOJI) | Turn photos into ASCII portraits, word mosaics or emoji art with 300 styles and previews on your own image. Edit with brushes, add motion and export PNG, text, GIF or video; projects and portable backups stay in your browser. |
-| 🫥 [PIMX VEIL](https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_VEIL) | Encrypt a payload and append it to a carrier file. |
-| 🔐 [PIMX WIDE](https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_WIDE) | Encrypt messages, files and folders locally with AES-256-GCM. Organize encrypted packages in a password-protected vault, create passwords or passphrases, and keep encrypted backups; local tools work offline after caching. |
-| 🌐 [PIMX PASS DNS](https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_PASS_DNS) | Compare DNS resolvers on your own connection with real DNS-over-HTTPS queries, a live 3D network, saved comparisons and device setup guides. Keep network-specific history, import custom resolvers and export results. |
-| 🛡️ [PIMX PASS PANEL](https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_PASS_PANEL) | Manage a Cloudflare Worker proxy and subscriptions. |
-| 🗓️ [PIMX PLANNER](https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_PLANNER) | A workspace for tasks, goals, study tracking and a diary. |
-| 🎬 [PIMX ELTEX](https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_ELTEX) | Publish AI-building episodes, code and project previews. |
-| 🚀 [PIMX](https://github.com/MOHAMMADREZAABEDINPOOR/PIMX) | The home of independent tools in the PIMX ecosystem. |
-| 💛 [PIMX SUPPORT](https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_SUPPORT) | A bilingual donation page for supporting the ecosystem. |
-| 👨‍💻 [PERSONAL WEBSITE](https://github.com/MOHAMMADREZAABEDINPOOR/personal-website) | A personal website with projects, certificates and locale content. |
-| 🚢 [IMPORT / EXPORT](https://github.com/MOHAMMADREZAABEDINPOOR/Import-Export-Company) | A multi-page import/export company website. |
-| 🌤️ [PIMX WEATHER](https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_WEATHER) | Weather, forecasts and astronomical visualizations. |
-| 📶 [PIMX PASS BOT](https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_PASS_BOT) | Telegram tools for finding and testing network configurations. |
-| 👛 [MML WALLET](https://github.com/MOHAMMADREZAABEDINPOOR/mml-wallet) | A Telegram wallet workflow with SQLite persistence. |
-| 🎮 [PIMX PLAY BOT](https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_PLAY_BOT) | Discover applications and browse results in Telegram. |
-| 🎧 [PIMX SONIC](https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_SONIC_BOT) | A Python music and media bot for Telegram. |
-| 📱 [PIMX CHAT PWA](https://github.com/MOHAMMADREZAABEDINPOOR/pwa-chatbot) | A Node/Express chat workspace with localized web pages. |
-| 📬 [EMAIL GENERATOR](https://github.com/MOHAMMADREZAABEDINPOOR/email-generator) | Create temporary inboxes, watch messages and extract codes. |
-| 🛒 [SHOP / DJANGO](https://github.com/MOHAMMADREZAABEDINPOOR/shop) | A Django storefront with carts, stock-aware orders and a payment sandbox. |
-| 📦 [SHOP 03 / PHP](https://github.com/MOHAMMADREZAABEDINPOOR/shop3) | A compact PHP/SQLite storefront with customer and admin pages. |
-| ✨ [TELEGRAM / GEMINI](https://github.com/MOHAMMADREZAABEDINPOOR/telegram-bot) | A compact Telegram assistant connected to Gemini. |
+<a id="map"></a>
+<img src="assets/pimx/tab-map.svg" width="100%" alt="03 the map"/>
+<img src="assets/pimx/map.svg" width="100%" alt="Map of all 44 PIMX projects across eight sectors"/>
 
 <details>
-<summary>🌠 More corners of the PIMX universe</summary>
+<summary><b>Jump to any project (all 44)</b></summary>
+<br/>
 
-| Project | Focus |
-|:---|:---|
-| 🛰️ [PIMX SATS](https://github.com/MOHAMMADREZAABEDINPOOR/PIMXSATS) | An interactive satellite and solar-system explorer. A Three.js globe, satellite.js orbit propagation and pass predictions turn orbital data into a visual workspace. |
-| 📡 [PIMX PERSONAL](https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_PERSONAL) | A React server-discovery dashboard with a Node backend for collecting, testing and listing proxy/server configurations. The source is a network tool despite the repository name. |
-| 🌀 [PIMX PORTAL](https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_PORTAL) | A bilingual visual directory for the PIMX ecosystem. Distinct project posters lead visitors to individual tools and a support destination. |
-| 🪐 [SPATIAL PORTFOLIO](https://github.com/MOHAMMADREZAABEDINPOOR/3d-animated-interactive-portfolio) | A personal portfolio pairing a React Three Fiber frontend with an Express project API. Three.js scenes and Framer Motion transitions frame the project showcase. |
-| 🏙️ [TEHRAN](https://github.com/MOHAMMADREZAABEDINPOOR/Tehran) | A static cultural/media website with multiple editorial pages, embedded video content and a dark visual theme. |
-| 🤖 [PIMX EDGE BOT](https://github.com/MOHAMMADREZAABEDINPOOR/BOT) | A Telegram AI assistant implemented as a Cloudflare Worker, with provider routing, chat memory, reminders and per-user timezone helpers. |
-| 🏡 [PROPERTY DISCOVERY BOT](https://github.com/MOHAMMADREZAABEDINPOOR/telegram-web-scraping-bot) | A collection of Telegram and agent scripts for property-listing discovery, with Agno/Gemini integration and Scrapling extraction helpers. |
-| 💬 [PIMX CHAT · DJANGO](https://github.com/MOHAMMADREZAABEDINPOOR/chat) | A Django chat application with account management, persisted conversations, static assets and an AI response integration. |
-
+<table>
+<tr><td width="25%"><a href="#swap"><img src="assets/pimx/nav-swap.svg" width="100%" alt="PIMX SWAP"/></a></td><td width="25%"><a href="#node"><img src="assets/pimx/nav-node.svg" width="100%" alt="PIMX NODE"/></a></td><td width="25%"><a href="#study"><img src="assets/pimx/nav-study.svg" width="100%" alt="PIMX STUDY"/></a></td><td width="25%"><a href="#exam"><img src="assets/pimx/nav-exam.svg" width="100%" alt="PIMXSTUDY EXAM SOLVER"/></a></td></tr>
+<tr><td width="25%"><a href="#comp"><img src="assets/pimx/nav-comp.svg" width="100%" alt="PIMX COMP"/></a></td><td width="25%"><a href="#sats"><img src="assets/pimx/nav-sats.svg" width="100%" alt="PIMX SATS"/></a></td><td width="25%"><a href="#moji"><img src="assets/pimx/nav-moji.svg" width="100%" alt="PIMX MOJI"/></a></td><td width="25%"><a href="#agentbot"><img src="assets/pimx/nav-agentbot.svg" width="100%" alt="PIMX AGENT BOT"/></a></td></tr>
+<tr><td width="25%"><a href="#voice"><img src="assets/pimx/nav-voice.svg" width="100%" alt="PIMX VOICE"/></a></td><td width="25%"><a href="#privacy"><img src="assets/pimx/nav-privacy.svg" width="100%" alt="PIMX VEIL"/></a></td><td width="25%"><a href="#wide"><img src="assets/pimx/nav-wide.svg" width="100%" alt="PIMX WIDE"/></a></td><td width="25%"><a href="#dns"><img src="assets/pimx/nav-dns.svg" width="100%" alt="PIMX PASS / DNS"/></a></td></tr>
+<tr><td width="25%"><a href="#morph"><img src="assets/pimx/nav-morph.svg" width="100%" alt="PIMX MORPH"/></a></td><td width="25%"><a href="#savebot"><img src="assets/pimx/nav-savebot.svg" width="100%" alt="PIMX SAVE BOT"/></a></td><td width="25%"><a href="#agent"><img src="assets/pimx/nav-agent.svg" width="100%" alt="PIMX AGENT"/></a></td><td width="25%"><a href="#portfolio"><img src="assets/pimx/nav-portfolio.svg" width="100%" alt="PIMX PORTFOLIO"/></a></td></tr>
+<tr><td width="25%"><a href="#eltex"><img src="assets/pimx/nav-eltex.svg" width="100%" alt="PIMX ELTEX"/></a></td><td width="25%"><a href="#fail"><img src="assets/pimx/nav-fail.svg" width="100%" alt="PIMX FAIL"/></a></td><td width="25%"><a href="#weather"><img src="assets/pimx/nav-weather.svg" width="100%" alt="PIMX WEATHER"/></a></td><td width="25%"><a href="#portal"><img src="assets/pimx/nav-portal.svg" width="100%" alt="PIMX PORTAL"/></a></td></tr>
+<tr><td width="25%"><a href="#dash"><img src="assets/pimx/nav-dash.svg" width="100%" alt="PIMX DASH"/></a></td><td width="25%"><a href="#planner"><img src="assets/pimx/nav-planner.svg" width="100%" alt="PIMX PLANNER"/></a></td><td width="25%"><a href="#panel"><img src="assets/pimx/nav-panel.svg" width="100%" alt="PIMX PASS PANEL"/></a></td><td width="25%"><a href="#support"><img src="assets/pimx/nav-support.svg" width="100%" alt="PIMX SUPPORT"/></a></td></tr>
+<tr><td width="25%"><a href="#pimx"><img src="assets/pimx/nav-pimx.svg" width="100%" alt="PIMX"/></a></td><td width="25%"><a href="#shop2"><img src="assets/pimx/nav-shop2.svg" width="100%" alt="SHOP 02 · LARAVEL"/></a></td><td width="25%"><a href="#mahyar"><img src="assets/pimx/nav-mahyar.svg" width="100%" alt="MAHYAR ENGLISH ACADEMY"/></a></td><td width="25%"><a href="#edgebot"><img src="assets/pimx/nav-edgebot.svg" width="100%" alt="PIMX EDGE BOT"/></a></td></tr>
+<tr><td width="25%"><a href="#passbot"><img src="assets/pimx/nav-passbot.svg" width="100%" alt="PIMX PASS BOT"/></a></td><td width="25%"><a href="#sonic"><img src="assets/pimx/nav-sonic.svg" width="100%" alt="PIMX SONIC"/></a></td><td width="25%"><a href="#playbot"><img src="assets/pimx/nav-playbot.svg" width="100%" alt="PIMX PLAY BOT"/></a></td><td width="25%"><a href="#mml"><img src="assets/pimx/nav-mml.svg" width="100%" alt="MML WALLET"/></a></td></tr>
+<tr><td width="25%"><a href="#tggemini"><img src="assets/pimx/nav-tggemini.svg" width="100%" alt="TELEGRAM × GEMINI"/></a></td><td width="25%"><a href="#property"><img src="assets/pimx/nav-property.svg" width="100%" alt="PROPERTY DISCOVERY BOT"/></a></td><td width="25%"><a href="#personal"><img src="assets/pimx/nav-personal.svg" width="100%" alt="PIMX PERSONAL"/></a></td><td width="25%"><a href="#pwachat"><img src="assets/pimx/nav-pwachat.svg" width="100%" alt="PIMX CHAT PWA"/></a></td></tr>
+<tr><td width="25%"><a href="#djchat"><img src="assets/pimx/nav-djchat.svg" width="100%" alt="PIMX CHAT · DJANGO"/></a></td><td width="25%"><a href="#email"><img src="assets/pimx/nav-email.svg" width="100%" alt="EMAIL GENERATOR"/></a></td><td width="25%"><a href="#spatial"><img src="assets/pimx/nav-spatial.svg" width="100%" alt="SPATIAL PORTFOLIO"/></a></td><td width="25%"><a href="#shop"><img src="assets/pimx/nav-shop.svg" width="100%" alt="SHOP · DJANGO"/></a></td></tr>
+<tr><td width="25%"><a href="#shop3"><img src="assets/pimx/nav-shop3.svg" width="100%" alt="SHOP 03 · PHP"/></a></td><td width="25%"><a href="#tehran"><img src="assets/pimx/nav-tehran.svg" width="100%" alt="TEHRAN"/></a></td><td width="25%"><a href="#impex"><img src="assets/pimx/nav-impex.svg" width="100%" alt="IMPORT / EXPORT"/></a></td><td width="25%"><a href="#personalsite"><img src="assets/pimx/nav-personalsite.svg" width="100%" alt="PERSONAL WEBSITE"/></a></td></tr>
+</table>
 </details>
 
-<details>
-<summary>🎓 Earlier experiments & the learning archive</summary>
+<a id="fleet"></a>
+<img src="assets/pimx/tab-fleet.svg" width="100%" alt="04 the fleet"/>
+<a id="swap"></a>
+<a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_SWAP/releases/latest"><img src="assets/pimx/spec-swap.svg" width="100%" alt="PIMX SWAP: Wrong keyboard layout? One shortcut and it's fixed."/></a>
+<p align="right"><a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_SWAP/releases/latest"><img src="assets/pimx/btn-download.svg" height="36" alt="download"/></a>&nbsp;<a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_SWAP"><img src="assets/pimx/btn-source.svg" height="36" alt="source"/></a></p>
 
-The earlier chapters: Python, C++, databases, web exercises and Git course work.
+<a id="node"></a>
+<a href="https://pimxnode.pages.dev"><img src="assets/pimx/spec-node.svg" width="100%" alt="PIMX NODE: Send files between browsers. No cloud in the middle."/></a>
+<p align="right"><a href="https://pimxnode.pages.dev"><img src="assets/pimx/btn-live.svg" height="36" alt="live"/></a>&nbsp;<a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_NODE"><img src="assets/pimx/btn-source.svg" height="36" alt="source"/></a></p>
 
-| Repository | Focus |
-|:---|:---|
-| 🎲 [gussing-number](https://github.com/MOHAMMADREZAABEDINPOOR/gussing-number) | A console guessing game that chooses a number from 1 to 10 and records the best attempt count during the current session. |
-| 🎯 [gussing-number-with-js](https://github.com/MOHAMMADREZAABEDINPOOR/gussing-number-with-js) | A small browser game with a random answer in the range 0–999, higher/lower hints and ten incorrect-guess opportunities. |
-| 🕰️ [clock](https://github.com/MOHAMMADREZAABEDINPOOR/clock) | A Tkinter digital clock that updates its time label every 200 milliseconds. |
-| ♟️ [chess-timer-with-python](https://github.com/MOHAMMADREZAABEDINPOOR/chess-timer-with-python) | A Tkinter exercise with separate player counters and buttons for switching between players. |
-| 🌡️ [temperuture](https://github.com/MOHAMMADREZAABEDINPOOR/temperuture) | A simulated temperature controller with increase/decrease buttons and heater/cooler status labels. |
-| 🌡️ [thermometer](https://github.com/MOHAMMADREZAABEDINPOOR/thermometer) | A reusable Tkinter thermometer class demonstrated with two independent panels. |
-| ⏳ [time-with-tkinter-library](https://github.com/MOHAMMADREZAABEDINPOOR/time-with-tkinter-library) | A Tkinter countdown exercise with hour, minute and second fields and an expiration dialog. |
-| ⏱️ [timer-with-threading-library](https://github.com/MOHAMMADREZAABEDINPOOR/timer-with-threading-library) | A Tkinter/threading exercise with two independently started countdown counters. |
-| 🪟 [open-random-window](https://github.com/MOHAMMADREZAABEDINPOOR/open-random-window) | A small Tkinter experiment that creates ten windows with randomized sizes and positions. |
-| 🐢 [turtle-library](https://github.com/MOHAMMADREZAABEDINPOOR/turtle-library) | A collection of introductory Python scripts: one console input exercise and five turtle drawing experiments built from repeated forward/turn commands. |
-| 📝 [c-mn](https://github.com/MOHAMMADREZAABEDINPOOR/c-mn) | A C++ console program that reads whitespace-delimited text and writes each value to a file until the user enters exit. |
-| 🧮 [my-project](https://github.com/MOHAMMADREZAABEDINPOOR/my-project) | An early C++ file-I/O exercise that accepts integers until zero, writes nonzero values and prints the input count. |
-| 🔢 [cpp](https://github.com/MOHAMMADREZAABEDINPOOR/cpp) | A C++ program that reads a 3×3 integer matrix, separates its columns into arrays and prints column values in sequence. |
-| 📒 [exam](https://github.com/MOHAMMADREZAABEDINPOOR/exam) | A forked C++ exercise that experiments with username input and file persistence. It is preserved as a learning snapshot with upstream attribution. |
-| 🗄️ [sqlalchemy](https://github.com/MOHAMMADREZAABEDINPOOR/sqlalchemy) | Four Python ORM exercises demonstrate insertion, selection, update and deletion against a MySQL table. |
-| 🖱️ [spam-with-pyautogui](https://github.com/MOHAMMADREZAABEDINPOOR/spam-with-pyautogui) | A short PyAutoGUI experiment that sends a fixed sequence of Windows keyboard events after timed delays. |
-| 🎓 [coursera](https://github.com/MOHAMMADREZAABEDINPOOR/coursera) | A small collection of HTML/CSS course work with a root page and a module3-solution directory. |
-| 🌱 [test](https://github.com/MOHAMMADREZAABEDINPOOR/test) | A course assignment repository with a shell simple-interest calculator and contribution/community files. |
-| 🍴 [mcino-Introduction-to-Git-and-GitHub](https://github.com/MOHAMMADREZAABEDINPOOR/mcino-Introduction-to-Git-and-GitHub) | A forked Git/GitHub course repository with interest-calculator exercises and upstream community documents. |
-| 📚 [Web-Application-Technologies-and-Django-Coursera](https://github.com/MOHAMMADREZAABEDINPOOR/Web-Application-Technologies-and-Django-Coursera) | A forked course-material archive organized by Week 1 through Week 5 for Web Application Technologies and Django. |
+<a id="study"></a>
+<a href="https://pimxstudy.pages.dev"><img src="assets/pimx/spec-study.svg" width="100%" alt="PIMX STUDY: An AI study room that argues with itself until it's right."/></a>
+<p align="right"><a href="https://pimxstudy.pages.dev"><img src="assets/pimx/btn-live.svg" height="36" alt="live"/></a>&nbsp;<a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_STUDY"><img src="assets/pimx/btn-source.svg" height="36" alt="source"/></a>&nbsp;<a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_STUDY_EXTENSION"><img src="assets/pimx/btn-source.svg" height="36" alt="extension source"/></a></p>
 
-</details>
+<a id="exam"></a>
+<a href="https://pimxstudy.pages.dev"><img src="assets/pimx/spec-exam.svg" width="100%" alt="PIMXSTUDY EXAM SOLVER: PIMX STUDY's brain, inside any multiple-choice quiz."/></a>
+<p align="right"><a href="https://pimxstudy.pages.dev"><img src="assets/pimx/btn-live.svg" height="36" alt="live"/></a>&nbsp;<a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_STUDY_EXTENSION"><img src="assets/pimx/btn-source.svg" height="36" alt="source"/></a></p>
 
-<a id="connect"></a>
+<a id="comp"></a>
+<a href="https://pimxcomp.pages.dev"><img src="assets/pimx/spec-comp.svg" width="100%" alt="PIMX COMP: Complex numbers, but you can grab them and spin them."/></a>
+<p align="right"><a href="https://pimxcomp.pages.dev"><img src="assets/pimx/btn-live.svg" height="36" alt="live"/></a>&nbsp;<a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_COMP"><img src="assets/pimx/btn-source.svg" height="36" alt="source"/></a></p>
 
-## 🤝 Build something better together
+<a id="sats"></a>
+<a href="https://pimxsats.pages.dev"><img src="assets/pimx/spec-sats.svg" width="100%" alt="PIMX SATS: 15,700+ real objects in orbit, on a globe you can hold."/></a>
+<p align="right"><a href="https://pimxsats.pages.dev"><img src="assets/pimx/btn-live.svg" height="36" alt="live"/></a>&nbsp;<a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMXSATS"><img src="assets/pimx/btn-source.svg" height="36" alt="source"/></a></p>
 
-Have an idea, feedback or a reproducible bug? Open an issue in the relevant repository. You can also explore PIMX SUPPORT to support the ecosystem.
+<a id="moji"></a>
+<a href="https://pimxmoji.pages.dev"><img src="assets/pimx/spec-moji.svg" width="100%" alt="PIMX MOJI: Photos in, ASCII, word mosaics and emoji art out."/></a>
+<p align="right"><a href="https://pimxmoji.pages.dev"><img src="assets/pimx/btn-live.svg" height="36" alt="live"/></a>&nbsp;<a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_MOJI"><img src="assets/pimx/btn-source.svg" height="36" alt="source"/></a></p>
 
-| Connect | Where |
-|:---|:---|
-| 💻 GitHub | [@MOHAMMADREZAABEDINPOOR](https://github.com/MOHAMMADREZAABEDINPOOR) |
-| 🚀 PIMX | [Ecosystem](https://github.com/MOHAMMADREZAABEDINPOOR/PIMX) |
-| 💛 Support | [PIMX SUPPORT](https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_SUPPORT) |
+<a id="agentbot"></a>
+<a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_AGENT_BOT"><img src="assets/pimx/spec-agentbot.svg" width="100%" alt="PIMX AGENT BOT: A full AI workspace, living inside Telegram."/></a>
+<p align="right"><a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_AGENT_BOT"><img src="assets/pimx/btn-source.svg" height="36" alt="source"/></a></p>
 
-<div align="center">
+<a id="voice"></a>
+<a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_VOICE/releases/latest"><img src="assets/pimx/spec-voice.svg" width="100%" alt="PIMX VOICE: Live dubbing and bilingual subtitles for any video tab."/></a>
+<p align="right"><a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_VOICE/releases/latest"><img src="assets/pimx/btn-download.svg" height="36" alt="download"/></a>&nbsp;<a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_VOICE"><img src="assets/pimx/btn-source.svg" height="36" alt="source"/></a></p>
 
-<a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX"><img src="assets/readme/signature.gif" width="1200" height="250" alt="Build. Learn. Refine. — animated three-dimensional PIMX signature" /></a>
+<a id="privacy"></a>
+<a href="https://pimxveil.pages.dev"><img src="assets/pimx/spec-privacy.svg" width="100%" alt="PIMX VEIL: Encrypt something, then hide it inside something else."/></a>
+<p align="right"><a href="https://pimxveil.pages.dev"><img src="assets/pimx/btn-live.svg" height="36" alt="live"/></a>&nbsp;<a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_VEIL"><img src="assets/pimx/btn-source.svg" height="36" alt="source"/></a></p>
 
-**[English](README.md) · [فارسی](README.fa.md)** · [Static poster](assets/readme/profile-hero.png)
+<a id="wide"></a>
+<a href="https://pimxwide.pages.dev"><img src="assets/pimx/spec-wide.svg" width="100%" alt="PIMX WIDE: An encryption toolbox and a vault that stays on your device."/></a>
+<p align="right"><a href="https://pimxwide.pages.dev"><img src="assets/pimx/btn-live.svg" height="36" alt="live"/></a>&nbsp;<a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_WIDE"><img src="assets/pimx/btn-source.svg" height="36" alt="source"/></a></p>
 
-</div>
+<a id="dns"></a>
+<a href="https://pimxpassdns.pages.dev"><img src="assets/pimx/spec-dns.svg" width="100%" alt="PIMX PASS / DNS: Find the fastest DNS on your connection, not someone else's."/></a>
+<p align="right"><a href="https://pimxpassdns.pages.dev"><img src="assets/pimx/btn-live.svg" height="36" alt="live"/></a>&nbsp;<a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_PASS_DNS"><img src="assets/pimx/btn-source.svg" height="36" alt="source"/></a></p>
 
-Project statistics refresh from the GitHub API every six hours through [this workflow](.github/workflows/readme-stats.yml); GitHub may delay scheduled runs.
+<a id="morph"></a>
+<a href="https://pimxmorph.pages.dev"><img src="assets/pimx/spec-morph.svg" width="100%" alt="PIMX MORPH: Convert anything to anything, without uploading it."/></a>
+<p align="right"><a href="https://pimxmorph.pages.dev"><img src="assets/pimx/btn-live.svg" height="36" alt="live"/></a>&nbsp;<a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_MORPH"><img src="assets/pimx/btn-source.svg" height="36" alt="source"/></a></p>
+
+<a id="savebot"></a>
+<a href="https://t.me/PIMX_SAVE_BOT"><img src="assets/pimx/spec-savebot.svg" width="100%" alt="PIMX SAVE BOT: Send a link, get the file."/></a>
+<p align="right"><a href="https://t.me/PIMX_SAVE_BOT"><img src="assets/pimx/btn-telegram.svg" height="36" alt="telegram"/></a>&nbsp;<a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_SAVE_BOT"><img src="assets/pimx/btn-source.svg" height="36" alt="source"/></a></p>
+
+<a id="agent"></a>
+<a href="https://pimxagent.pages.dev"><img src="assets/pimx/spec-agent.svg" width="100%" alt="PIMX AGENT: An AI workspace for real work, not just chat."/></a>
+<p align="right"><a href="https://pimxagent.pages.dev"><img src="assets/pimx/btn-live.svg" height="36" alt="live"/></a>&nbsp;<a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_AGENT"><img src="assets/pimx/btn-source.svg" height="36" alt="source"/></a></p>
+
+<a id="hangar"></a>
+<img src="assets/pimx/tab-hangar.svg" width="100%" alt="05 the hangar"/>
+<table>
+<tr>
+<td width="50%" valign="top"><a id="portfolio"></a><a href="https://pimx.pages.dev"><img src="assets/pimx/card-portfolio.svg" width="100%" alt="PIMX PORTFOLIO: My project exhibition, in ten languages."/></a><br/><a href="https://pimx.pages.dev"><img src="assets/pimx/btn-live.svg" height="36" alt="live"/></a>&nbsp;<a href="https://github.com/MOHAMMADREZAABEDINPOOR/pimxportfolio"><img src="assets/pimx/btn-source.svg" height="36" alt="source"/></a></td>
+<td width="50%" valign="top"><a id="eltex"></a><a href="https://pimxeltex.pages.dev"><img src="assets/pimx/card-eltex.svg" width="100%" alt="PIMX ELTEX: Episodes about building with AI, plus the code."/></a><br/><a href="https://pimxeltex.pages.dev"><img src="assets/pimx/btn-live.svg" height="36" alt="live"/></a>&nbsp;<a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_ELTEX"><img src="assets/pimx/btn-source.svg" height="36" alt="source"/></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a id="fail"></a><a href="https://pimxfail.pages.dev"><img src="assets/pimx/card-fail.svg" width="100%" alt="PIMX FAIL: An archive of startups that didn't make it."/></a><br/><a href="https://pimxfail.pages.dev"><img src="assets/pimx/btn-live.svg" height="36" alt="live"/></a>&nbsp;<a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_FAIL"><img src="assets/pimx/btn-source.svg" height="36" alt="source"/></a></td>
+<td width="50%" valign="top"><a id="weather"></a><a href="https://pimx-weather.pages.dev"><img src="assets/pimx/card-weather.svg" width="100%" alt="PIMX WEATHER: Forecasts, with the sky drawn properly."/></a><br/><a href="https://pimx-weather.pages.dev"><img src="assets/pimx/btn-live.svg" height="36" alt="live"/></a>&nbsp;<a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_WEATHER"><img src="assets/pimx/btn-source.svg" height="36" alt="source"/></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a id="portal"></a><a href="https://pimxportal.pages.dev"><img src="assets/pimx/card-portal.svg" width="100%" alt="PIMX PORTAL: One poster per tool, one place to start."/></a><br/><a href="https://pimxportal.pages.dev"><img src="assets/pimx/btn-live.svg" height="36" alt="live"/></a>&nbsp;<a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_PORTAL"><img src="assets/pimx/btn-source.svg" height="36" alt="source"/></a></td>
+<td width="50%" valign="top"><a id="dash"></a><a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMXDASH"><img src="assets/pimx/card-dash.svg" width="100%" alt="PIMX DASH: A new-tab page that actually helps you work."/></a><br/><a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMXDASH"><img src="assets/pimx/btn-source.svg" height="36" alt="source"/></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a id="planner"></a><a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_PLANNER"><img src="assets/pimx/card-planner.svg" width="100%" alt="PIMX PLANNER: Tasks, goals, grades and a diary in one place."/></a><br/><a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_PLANNER"><img src="assets/pimx/btn-source.svg" height="36" alt="source"/></a></td>
+<td width="50%" valign="top"><a id="panel"></a><a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_PASS_PANEL"><img src="assets/pimx/card-panel.svg" width="100%" alt="PIMX PASS PANEL: A whole management panel inside one Worker."/></a><br/><a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_PASS_PANEL"><img src="assets/pimx/btn-source.svg" height="36" alt="source"/></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a id="support"></a><a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_SUPPORT"><img src="assets/pimx/card-support.svg" width="100%" alt="PIMX SUPPORT: A support page with a 3D heart that follows you."/></a><br/><a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_SUPPORT"><img src="assets/pimx/btn-source.svg" height="36" alt="source"/></a></td>
+<td width="50%" valign="top"><a id="pimx"></a><a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX"><img src="assets/pimx/card-pimx.svg" width="100%" alt="PIMX: The home of the ecosystem."/></a><br/><a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX"><img src="assets/pimx/btn-source.svg" height="36" alt="source"/></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a id="shop2"></a><a href="https://github.com/MOHAMMADREZAABEDINPOOR/shop2"><img src="assets/pimx/card-shop2.svg" width="100%" alt="SHOP 02 · LARAVEL: A real storefront on Laravel 13."/></a><br/><a href="https://github.com/MOHAMMADREZAABEDINPOOR/shop2"><img src="assets/pimx/btn-source.svg" height="36" alt="source"/></a></td>
+<td width="50%" valign="top"><a id="mahyar"></a><a href="https://mahyar-english-academy.pages.dev"><img src="assets/pimx/card-mahyar.svg" width="100%" alt="MAHYAR ENGLISH ACADEMY: 800 days from Pre-A1 to C1."/></a><br/><a href="https://mahyar-english-academy.pages.dev"><img src="assets/pimx/btn-live.svg" height="36" alt="live"/></a>&nbsp;<img src="assets/pimx/btn-private.svg" height="36" alt="private repository"/></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a id="edgebot"></a><a href="https://github.com/MOHAMMADREZAABEDINPOOR/BOT"><img src="assets/pimx/card-edgebot.svg" width="100%" alt="PIMX EDGE BOT: An assistant with memory and reminders, on the edge."/></a><br/><a href="https://github.com/MOHAMMADREZAABEDINPOOR/BOT"><img src="assets/pimx/btn-source.svg" height="36" alt="source"/></a></td>
+<td width="50%" valign="top"><a id="passbot"></a><a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_PASS_BOT"><img src="assets/pimx/card-passbot.svg" width="100%" alt="PIMX PASS BOT: Find, parse and test network configs from Telegram."/></a><br/><a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_PASS_BOT"><img src="assets/pimx/btn-source.svg" height="36" alt="source"/></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a id="sonic"></a><a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_SONIC_BOT"><img src="assets/pimx/card-sonic.svg" width="100%" alt="PIMX SONIC: The original music and media bot."/></a><br/><a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_SONIC_BOT"><img src="assets/pimx/btn-source.svg" height="36" alt="source"/></a></td>
+<td width="50%" valign="top"><a id="playbot"></a><a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_PLAY_BOT"><img src="assets/pimx/card-playbot.svg" width="100%" alt="PIMX PLAY BOT: Find apps without leaving Telegram."/></a><br/><a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_PLAY_BOT"><img src="assets/pimx/btn-source.svg" height="36" alt="source"/></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a id="mml"></a><a href="https://github.com/MOHAMMADREZAABEDINPOOR/mml-wallet"><img src="assets/pimx/card-mml.svg" width="100%" alt="MML WALLET: A collection wallet bot with a dashboard."/></a><br/><a href="https://github.com/MOHAMMADREZAABEDINPOOR/mml-wallet"><img src="assets/pimx/btn-source.svg" height="36" alt="source"/></a></td>
+<td width="50%" valign="top"><a id="tggemini"></a><a href="https://github.com/MOHAMMADREZAABEDINPOOR/telegram-bot"><img src="assets/pimx/card-tggemini.svg" width="100%" alt="TELEGRAM × GEMINI: The smallest useful AI bot."/></a><br/><a href="https://github.com/MOHAMMADREZAABEDINPOOR/telegram-bot"><img src="assets/pimx/btn-source.svg" height="36" alt="source"/></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a id="property"></a><a href="https://github.com/MOHAMMADREZAABEDINPOOR/telegram-web-scraping-bot"><img src="assets/pimx/card-property.svg" width="100%" alt="PROPERTY DISCOVERY BOT: Housing listings, delivered to the chat."/></a><br/><a href="https://github.com/MOHAMMADREZAABEDINPOOR/telegram-web-scraping-bot"><img src="assets/pimx/btn-source.svg" height="36" alt="source"/></a></td>
+<td width="50%" valign="top"><a id="personal"></a><a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_PERSONAL"><img src="assets/pimx/card-personal.svg" width="100%" alt="PIMX PERSONAL: Collect, test and copy server configs."/></a><br/><a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_PERSONAL"><img src="assets/pimx/btn-source.svg" height="36" alt="source"/></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a id="pwachat"></a><a href="https://github.com/MOHAMMADREZAABEDINPOOR/pwa-chatbot"><img src="assets/pimx/card-pwachat.svg" width="100%" alt="PIMX CHAT PWA: An installable AI chat with memory."/></a><br/><a href="https://github.com/MOHAMMADREZAABEDINPOOR/pwa-chatbot"><img src="assets/pimx/btn-source.svg" height="36" alt="source"/></a></td>
+<td width="50%" valign="top"><a id="djchat"></a><a href="https://github.com/MOHAMMADREZAABEDINPOOR/chat"><img src="assets/pimx/card-djchat.svg" width="100%" alt="PIMX CHAT · DJANGO: Accounts, saved conversations, AI replies."/></a><br/><a href="https://github.com/MOHAMMADREZAABEDINPOOR/chat"><img src="assets/pimx/btn-source.svg" height="36" alt="source"/></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a id="email"></a><a href="https://github.com/MOHAMMADREZAABEDINPOOR/email-generator"><img src="assets/pimx/card-email.svg" width="100%" alt="EMAIL GENERATOR: Temporary inboxes from the terminal."/></a><br/><a href="https://github.com/MOHAMMADREZAABEDINPOOR/email-generator"><img src="assets/pimx/btn-source.svg" height="36" alt="source"/></a></td>
+<td width="50%" valign="top"><a id="spatial"></a><a href="https://github.com/MOHAMMADREZAABEDINPOOR/3d-animated-interactive-portfolio"><img src="assets/pimx/card-spatial.svg" width="100%" alt="SPATIAL PORTFOLIO: A portfolio you move through."/></a><br/><a href="https://github.com/MOHAMMADREZAABEDINPOOR/3d-animated-interactive-portfolio"><img src="assets/pimx/btn-source.svg" height="36" alt="source"/></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a id="shop"></a><a href="https://github.com/MOHAMMADREZAABEDINPOOR/shop"><img src="assets/pimx/card-shop.svg" width="100%" alt="SHOP · DJANGO: A storefront with stock-aware orders."/></a><br/><a href="https://github.com/MOHAMMADREZAABEDINPOOR/shop"><img src="assets/pimx/btn-source.svg" height="36" alt="source"/></a></td>
+<td width="50%" valign="top"><a id="shop3"></a><a href="https://github.com/MOHAMMADREZAABEDINPOOR/shop3"><img src="assets/pimx/card-shop3.svg" width="100%" alt="SHOP 03 · PHP: A shop with no framework at all."/></a><br/><a href="https://github.com/MOHAMMADREZAABEDINPOOR/shop3"><img src="assets/pimx/btn-source.svg" height="36" alt="source"/></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a id="tehran"></a><a href="https://github.com/MOHAMMADREZAABEDINPOOR/Tehran"><img src="assets/pimx/card-tehran.svg" width="100%" alt="TEHRAN: A dark cultural and media site."/></a><br/><a href="https://github.com/MOHAMMADREZAABEDINPOOR/Tehran"><img src="assets/pimx/btn-source.svg" height="36" alt="source"/></a></td>
+<td width="50%" valign="top"><a id="impex"></a><a href="https://github.com/MOHAMMADREZAABEDINPOOR/Import-Export-Company"><img src="assets/pimx/card-impex.svg" width="100%" alt="IMPORT / EXPORT: A corporate site, built page by page."/></a><br/><a href="https://github.com/MOHAMMADREZAABEDINPOOR/Import-Export-Company"><img src="assets/pimx/btn-source.svg" height="36" alt="source"/></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a id="personalsite"></a><a href="https://github.com/MOHAMMADREZAABEDINPOOR/personal-website"><img src="assets/pimx/card-personalsite.svg" width="100%" alt="PERSONAL WEBSITE: Where the portfolio started."/></a><br/><a href="https://github.com/MOHAMMADREZAABEDINPOOR/personal-website"><img src="assets/pimx/btn-source.svg" height="36" alt="source"/></a></td>
+<td width="50%"></td>
+</tr>
+</table>
+
+<a id="numbers"></a>
+<img src="assets/pimx/tab-numbers.svg" width="100%" alt="06 by the numbers"/>
+<img src="assets/pimx/numbers.svg" width="100%" alt="By the numbers: 15,700+ satellites, 600,000 PBKDF2 iterations, 300 styles, 800 days, 13 MiB idle RAM"/>
+
+<a id="arch"></a>
+<img src="assets/pimx/tab-arch.svg" width="100%" alt="07 under the hood"/>
+<img src="assets/pimx/architecture.svg" width="100%" alt="Architecture: browser, Windows, Telegram and extensions running locally or on Cloudflare and Supabase, storing in IndexedDB, D1, KV and SQLite, thinking with Gemini, OpenAI-compatible and Anthropic models"/>
+
+<a id="stack"></a>
+<img src="assets/pimx/tab-stack.svg" width="100%" alt="08 toolbox"/>
+<img src="assets/pimx/stack.svg" width="100%" alt="Languages and tools: Python, TypeScript, JavaScript, Rust, PHP, C++, React, Next.js, Django, Laravel, Cloudflare Workers and more"/>
+
+<a id="process"></a>
+<img src="assets/pimx/tab-process.svg" width="100%" alt="09 how I build"/>
+<img src="assets/pimx/process.svg" width="100%" alt="Idea, design, build, refine, ship"/>
+
+<a id="log"></a>
+<img src="assets/pimx/tab-log.svg" width="100%" alt="10 flight log"/>
+<img src="assets/pimx/timeline-2021.svg" width="100%" alt="Flight log 2021"/>
+<img src="assets/pimx/timeline-2022.svg" width="100%" alt="Flight log 2022"/>
+<img src="assets/pimx/timeline-2023.svg" width="100%" alt="Flight log 2023"/>
+<img src="assets/pimx/timeline-2025.svg" width="100%" alt="Flight log 2025"/>
+<img src="assets/pimx/timeline-2026.svg" width="100%" alt="Flight log 2026"/>
+<img src="assets/pimx/timeline-next.svg" width="100%" alt="Flight log next"/>
+
+<a id="departures"></a>
+<img src="assets/pimx/tab-departures.svg" width="100%" alt="11 departures"/>
+<img src="assets/pimx/departures.svg" width="100%" alt="Departure board of PIMX projects"/>
+
+<a id="trophies"></a>
+<img src="assets/pimx/tab-trophies.svg" width="100%" alt="12 trophy shelf"/>
+<img src="assets/pimx/trophies.svg" width="100%" alt="Trophy shelf"/>
+
+<a id="certs"></a>
+<img src="assets/pimx/tab-certs.svg" width="100%" alt="13 credentials"/>
+<a href="https://pimx.pages.dev"><img src="assets/pimx/certs.svg" width="100%" alt="Eleven certificates with grades, average above 93 percent"/></a>
+
+<a id="archive"></a>
+<img src="assets/pimx/tab-archive.svg" width="100%" alt="14 where it started"/>
+<img src="assets/pimx/archive.svg" width="100%" alt="Twenty early learning repositories"/>
+
+<table>
+<tr><td width="25%"><a href="https://github.com/MOHAMMADREZAABEDINPOOR/cpp"><img src="assets/pimx/repo-cpp.svg" width="100%" alt="cpp"/></a></td><td width="25%"><a href="https://github.com/MOHAMMADREZAABEDINPOOR/c-mn"><img src="assets/pimx/repo-c-mn.svg" width="100%" alt="c-mn"/></a></td><td width="25%"><a href="https://github.com/MOHAMMADREZAABEDINPOOR/my-project"><img src="assets/pimx/repo-my-project.svg" width="100%" alt="my-project"/></a></td><td width="25%"><a href="https://github.com/MOHAMMADREZAABEDINPOOR/exam"><img src="assets/pimx/repo-exam.svg" width="100%" alt="exam"/></a></td></tr>
+<tr><td width="25%"><a href="https://github.com/MOHAMMADREZAABEDINPOOR/chess-timer-with-python"><img src="assets/pimx/repo-chess-timer-with-python.svg" width="100%" alt="chess-timer-with-python"/></a></td><td width="25%"><a href="https://github.com/MOHAMMADREZAABEDINPOOR/gussing-number"><img src="assets/pimx/repo-gussing-number.svg" width="100%" alt="gussing-number"/></a></td><td width="25%"><a href="https://github.com/MOHAMMADREZAABEDINPOOR/gussing-number-with-js"><img src="assets/pimx/repo-gussing-number-with-js.svg" width="100%" alt="gussing-number-with-js"/></a></td><td width="25%"><a href="https://github.com/MOHAMMADREZAABEDINPOOR/clock"><img src="assets/pimx/repo-clock.svg" width="100%" alt="clock"/></a></td></tr>
+<tr><td width="25%"><a href="https://github.com/MOHAMMADREZAABEDINPOOR/temperuture"><img src="assets/pimx/repo-temperuture.svg" width="100%" alt="temperuture"/></a></td><td width="25%"><a href="https://github.com/MOHAMMADREZAABEDINPOOR/thermometer"><img src="assets/pimx/repo-thermometer.svg" width="100%" alt="thermometer"/></a></td><td width="25%"><a href="https://github.com/MOHAMMADREZAABEDINPOOR/time-with-tkinter-library"><img src="assets/pimx/repo-time-with-tkinter-library.svg" width="100%" alt="time-with-tkinter-library"/></a></td><td width="25%"><a href="https://github.com/MOHAMMADREZAABEDINPOOR/timer-with-threading-library"><img src="assets/pimx/repo-timer-with-threading-library.svg" width="100%" alt="timer-with-threading-library"/></a></td></tr>
+<tr><td width="25%"><a href="https://github.com/MOHAMMADREZAABEDINPOOR/open-random-window"><img src="assets/pimx/repo-open-random-window.svg" width="100%" alt="open-random-window"/></a></td><td width="25%"><a href="https://github.com/MOHAMMADREZAABEDINPOOR/turtle-library"><img src="assets/pimx/repo-turtle-library.svg" width="100%" alt="turtle-library"/></a></td><td width="25%"><a href="https://github.com/MOHAMMADREZAABEDINPOOR/sqlalchemy"><img src="assets/pimx/repo-sqlalchemy.svg" width="100%" alt="sqlalchemy"/></a></td><td width="25%"><a href="https://github.com/MOHAMMADREZAABEDINPOOR/spam-with-pyautogui"><img src="assets/pimx/repo-spam-with-pyautogui.svg" width="100%" alt="spam-with-pyautogui"/></a></td></tr>
+<tr><td width="25%"><a href="https://github.com/MOHAMMADREZAABEDINPOOR/coursera"><img src="assets/pimx/repo-coursera.svg" width="100%" alt="coursera"/></a></td><td width="25%"><a href="https://github.com/MOHAMMADREZAABEDINPOOR/Web-Application-Technologies-and-Django-Coursera"><img src="assets/pimx/repo-Web-Application-Technologies-and-Django-Coursera.svg" width="100%" alt="Web-Application-Technologies-and-Django-Coursera"/></a></td><td width="25%"><a href="https://github.com/MOHAMMADREZAABEDINPOOR/mcino-Introduction-to-Git-and-GitHub"><img src="assets/pimx/repo-mcino-Introduction-to-Git-and-GitHub.svg" width="100%" alt="mcino-Introduction-to-Git-and-GitHub"/></a></td><td width="25%"><a href="https://github.com/MOHAMMADREZAABEDINPOOR/test"><img src="assets/pimx/repo-test.svg" width="100%" alt="test"/></a></td></tr>
+</table>
+
+<a id="launch"></a>
+<img src="assets/pimx/tab-launch.svg" width="100%" alt="15 launch pad"/>
+<a href="https://github.com/MOHAMMADREZAABEDINPOOR/MOHAMMADREZAABEDINPOOR/issues/new?title=launch%20%7C%20hello%20from%20&body=Just%20press%20%2A%2ASubmit%20new%20issue%2A%2A.%20You%20can%20change%20the%20message%20after%20%60launch%20%7C%60%20%2860%20characters%20max%29.%0A%0AA%20GitHub%20Action%20will%20put%20your%20avatar%20into%20orbit%20on%20the%20profile%20within%20a%20couple%20of%20minutes%2C%20reply%20here%20and%20close%20this%20issue."><img src="assets/pimx/orbit.svg" width="100%" alt="Satellites launched by visitors"/></a>
+
+<p align="center"><a href="https://github.com/MOHAMMADREZAABEDINPOOR/MOHAMMADREZAABEDINPOOR/issues/new?title=launch%20%7C%20hello%20from%20&body=Just%20press%20%2A%2ASubmit%20new%20issue%2A%2A.%20You%20can%20change%20the%20message%20after%20%60launch%20%7C%60%20%2860%20characters%20max%29.%0A%0AA%20GitHub%20Action%20will%20put%20your%20avatar%20into%20orbit%20on%20the%20profile%20within%20a%20couple%20of%20minutes%2C%20reply%20here%20and%20close%20this%20issue."><img src="assets/pimx/btn-launch.svg" height="40" alt="launch your satellite"/></a></p>
+
+<!-- PIMX:LAUNCHES:START -->
+<p align="center"><a href="https://github.com/MOHAMMADREZAABEDINPOOR" title="@MOHAMMADREZAABEDINPOOR: mission control online"><img src="https://github.com/MOHAMMADREZAABEDINPOOR.png?size=64" width="40" height="40" alt="@MOHAMMADREZAABEDINPOOR"/></a></p>
+<!-- PIMX:LAUNCHES:END -->
+
+<a id="telemetry"></a>
+<img src="assets/pimx/tab-telemetry.svg" width="100%" alt="16 telemetry"/>
+<img src="assets/pimx/live-stats.svg" width="100%" alt="Live GitHub numbers"/>
+<img src="assets/pimx/live-activity.svg" width="100%" alt="Contribution skyline"/>
+
+<table><tr>
+<td width="50%"><img src="assets/pimx/live-langs.svg" width="100%" alt="Languages"/></td>
+<td width="50%"><img src="assets/pimx/live-recent.svg" width="100%" alt="Recently pushed"/></td>
+</tr></table>
+
+<img src="assets/pimx/live-grid.svg" width="100%" alt="Contribution calendar from real GitHub data, with a snake eating every active day"/>
+
+<a id="comms"></a>
+<img src="assets/pimx/tab-comms.svg" width="100%" alt="17 comms"/>
+<img src="assets/pimx/comms.svg" width="100%" alt="Contact: pimx.pages.dev, Telegram @Pleasechangetheworld, LinkedIn"/>
+
+<p align="center">
+<a href="https://pimx.pages.dev"><img src="assets/pimx/btn-portfolio.svg" height="36" alt="portfolio"/></a>&nbsp;
+<a href="https://t.me/Pleasechangetheworld"><img src="assets/pimx/btn-telegram.svg" height="36" alt="telegram"/></a>&nbsp;
+<a href="https://linkedin.com/in/MohammadReza-Abedinpoor"><img src="assets/pimx/btn-linkedin.svg" height="36" alt="linkedin"/></a>
+</p>
+
+<img src="assets/pimx/footer.svg" width="100%" alt="End of transmission"/>
